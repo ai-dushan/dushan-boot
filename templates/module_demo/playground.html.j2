@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playground — 渡山 Boot</title>
+    <meta name="description" content="渡山 Boot Framework Starter 交互式调试">
+    <link rel="icon" href="/static/welcome/img/avatar.jpg">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/module_demo/css/playground.css?v=1">
+</head>
+
+<body>
+    <div class="page">
+
+        <!-- Header -->
+        <div class="pg-header">
+            <a href="/" class="back-link" id="btn-back">← 返回首页</a>
+            <h1>🧪 Playground</h1>
+            <p class="subtitle">交互式测试 Framework 各 Starter 能力</p>
+        </div>
+
+        <!-- 操作栏 -->
+        <div class="toolbar">
+            <button class="btn-run-all" id="btn-run-all">▶ 全量测试</button>
+            <span class="stats" id="stats-bar">就绪</span>
+        </div>
+
+        <!-- Starter 卡片网格 -->
+        <div class="starter-grid" id="starter-grid">
+            {% for s in starters %}
+            <div class="starter-card" data-key="{{ s.key }}" id="card-{{ s.key }}">
+                <div class="card-header">
+                    <span class="card-icon">{{ s.icon }}</span>
+                    <h3>{{ s.label }}</h3>
+                    <span class="card-status" id="status-{{ s.key }}">⬜</span>
+                </div>
+                <div class="card-body">
+                    <pre class="card-result" id="result-{{ s.key }}">点击「运行」测试此 Starter</pre>
+                    <div class="card-footer">
+                        <span class="duration" id="duration-{{ s.key }}">—</span>
+                        <button class="btn-run" data-key="{{ s.key }}">运行</button>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+        <footer>
+            渡山 Boot · Playground 调试面板 ·
+            <a href="/docs" target="_blank">API 文档</a> ·
+            <a href="/admin-api/demo/playground/test-all" target="_blank">JSON 原始数据</a>
+        </footer>
+    </div>
+
+    <script src="/static/module_demo/js/playground.js?v=1"></script>
+</body>
+
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ app_name }}</title>
+    <meta name="description" content="渡山 Boot — 5 分钟启动的 FastAPI 原型基座">
+    <link rel="icon" href="/static/welcome/img/avatar.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/welcome/css/welcome.css?v=6">
+</head>
+
+<body>
+    <div class="page">
+
+        <!-- Hero -->
+        <div class="hero">
+            <img src="/static/welcome/img/avatar.jpg" alt="渡山" class="avatar">
+            <h1>渡山 Boot</h1>
+            <p class="subtitle"><span id="typewriter-text"></span><span class="typewriter-cursor">|</span></p>
+        </div>
+
+        <!-- 运行信息 -->
+        <div class="info">
+            <div class="info-item">
+                <div class="label">版本</div>
+                <div class="val">v{{ version }}</div>
+            </div>
+            <div class="info-item">
+                <div class="label">环境</div>
+                <div class="val">{{ env }}</div>
+            </div>
+            <div class="info-item">
+                <div class="label">地址</div>
+                <div class="val">{{ host }}:{{ port }}</div>
+            </div>
+            <div class="info-item">
+                <div class="label">Python</div>
+                <div class="val">{{ python_version }}</div>
+            </div>
+        </div>
+
+        <!-- 导航按钮 -->
+        <div class="links">
+            <a href="/docs" class="primary" id="btn-docs">📖 API 文档</a>
+            <a href="/redoc" class="secondary" id="btn-redoc">📋 ReDoc</a>
+            <a href="https://github.com/ai-dushan/dushan-boot" class="secondary" id="btn-github" target="_blank">⭐
+                GitHub</a>
+        </div>
+
+        <!-- 核心支柱 -->
+        <div class="section-title">🎯 三大核心支柱</div>
+        <div class="pillars">
+            <div class="pillar">
+                <div class="pillar-icon">🚀</div>
+                <h3>极速启动</h3>
+                <p>SQLite 零配置 · 一行命令点火<br>从克隆到运行 &lt; 5 分钟</p>
+            </div>
+            <div class="pillar">
+                <div class="pillar-icon">🧩</div>
+                <h3>模块化组件</h3>
+                <p>可插拔 Starter 架构<br>DI · ORM · 缓存 · 事件 · 定时任务</p>
+            </div>
+            <div class="pillar">
+                <div class="pillar-icon">🛠️</div>
+                <h3>开箱即用</h3>
+                <p>预置 DI 容器 · 自动路由编排<br>无需重复造轮子</p>
+            </div>
+        </div>
+
+        <!-- 框架内置能力 -->
+        <div class="section-title">⚡ 框架内置能力</div>
+        <div class="features">
+            <div class="feature">
+                <span class="icon">💉</span>
+                <div class="text">
+                    <h3>DI 容器</h3>
+                    <p>自动扫描 · 依赖注入 · 零配置</p>
+                </div>
+            </div>
+            <div class="feature">
+                <span class="icon">🔌</span>
+                <div class="text">
+                    <h3>Bootstrap Pipeline</h3>
+                    <p>可插拔启动步骤 · 失败可跳过</p>
+                </div>
+            </div>
+            <div class="feature">
+                <span class="icon">🌐</span>
+                <div class="text">
+                    <h3>WebSocket</h3>
+                    <p>实时推送 · 心跳检测 · 连接限流</p>
+                </div>
+            </div>
+            <div class="feature">
+                <span class="icon">🗄️</span>
+                <div class="text">
+                    <h3>ORM 多引擎</h3>
+                    <p>SQLite 即用 · 一行注释切 MySQL/PG</p>
+                </div>
+            </div>
+            <div class="feature">
+                <span class="icon">🔐</span>
+                <div class="text">
+                    <h3>安全套件</h3>
+                    <p>AES/RSA 加解密 · API Key 安全存储</p>
+                </div>
+            </div>
+            <div class="feature">
+                <span class="icon">🎨</span>
+                <div class="text">
+                    <h3>Jinja2 SSR</h3>
+                    <p>服务端渲染 · 无需前端构建</p>
+                </div>
+            </div>
+            <div class="feature">
+                <span class="icon">⚡</span>
+                <div class="text">
+                    <h3>原生 AsyncIO</h3>
+                    <p>FastAPI 底层加持 · 异步极致吞吐</p>
+                </div>
+            </div>
+            <div class="feature">
+                <span class="icon">🧩</span>
+                <div class="text">
+                    <h3>模块化 Starter</h3>
+                    <p>职责清晰 · 即插即用 · 平滑进化</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- AI 开发资产 -->
+        <div class="section-title">🤖 AI 开发资产</div>
+        <div class="pillars">
+            <div class="pillar">
+                <div class="pillar-icon">📏</div>
+                <h3>Rules</h3>
+                <p>3 套 Always-On 规则<br>全局编码 · 架构分层 · SSR 前端</p>
+            </div>
+            <div class="pillar">
+                <div class="pillar-icon">🔧</div>
+                <h3>Skills</h3>
+                <p>2 个按需技能<br>forge-codegen 12 类规范<br>forge-lint 25 条自动检查</p>
+            </div>
+            <div class="pillar">
+                <div class="pillar-icon">🔄</div>
+                <h3>Workflows</h3>
+                <p>3 条标准流程<br>/dev · /review · /module</p>
+            </div>
+        </div>
+        <div class="features">
+            <div class="feature">
+                <span class="icon">📏</span>
+                <div class="text">
+                    <h3>global.md</h3>
+                    <p>12 条全局编码原则 · 始终激活</p>
+                </div>
+            </div>
+            <div class="feature">
+                <span class="icon">🏗️</span>
+                <div class="text">
+                    <h3>architecture.md</h3>
+                    <p>8 条架构分层决策 · 不可违反</p>
+                </div>
+            </div>
+            <div class="feature">
+                <span class="icon">🎨</span>
+                <div class="text">
+                    <h3>frontend.md</h3>
+                    <p>9 条 SSR / Jinja2 / CSS / JS 约束</p>
+                </div>
+            </div>
+            <div class="feature">
+                <span class="icon">📖</span>
+                <div class="text">
+                    <h3>forge-codegen</h3>
+                    <p>12 个 reference MD · 替代 MCP</p>
+                </div>
+            </div>
+            <div class="feature">
+                <span class="icon">🔍</span>
+                <div class="text">
+                    <h3>forge-lint</h3>
+                    <p>25 条 AST 规则 · 零依赖 · 0.03s</p>
+                </div>
+            </div>
+            <div class="feature">
+                <span class="icon">🚀</span>
+                <div class="text">
+                    <h3>/dev · /review · /module</h3>
+                    <p>开发辅助 · 代码审查 · 模块生成</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Playground 入口 -->
+        {% if playground_enabled %}
+        <div class="links" style="margin-top: 0;">
+            <a href="/admin-api/demo/playground" class="primary" id="btn-playground">🧪 Playground 调试</a>
+        </div>
+        {% endif %}
+
+        <!-- 快速开始终端 -->
+        <div class="section-title">🛠️ 快速开始</div>
+        <div class="quickstart">
+            <div class="quickstart-header">
+                <span class="dot dot-r"></span>
+                <span class="dot dot-y"></span>
+                <span class="dot dot-g"></span>
+                <span>Terminal</span>
+            </div>
+            <pre><span class="cmd">git clone</span> https://github.com/ai-dushan/dushan-forge.git
+<span class="cmd">cd</span> dushan-forge
+<span class="cmd">pip install</span> poetry                       <span class="cmt"># 如已安装可跳过</span>
+<span class="cmd">poetry install</span> <span class="arg">-E module --with core</span>     <span class="cmt"># 自动创建虚拟环境</span>
+<span class="cmd">python</span> app.py                              <span class="cmt"># → http://{{ host }}:{{ port }}</span></pre>
+        </div>
+
+        <footer>
+            渡山 Boot v{{ version }} · 5 分钟启动的 FastAPI 原型基座 ·
+            <a href="https://fastapi.tiangolo.com" target="_blank">FastAPI</a> ·
+            <a href="https://jinja.palletsprojects.com" target="_blank">Jinja2</a> ·
+            <a href="https://www.sqlalchemy.org" target="_blank">SQLAlchemy</a>
+        </footer>
+    </div>
+    <script src="/static/welcome/js/welcome.js?v=6"></script>
+</body>
+
+</html>

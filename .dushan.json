@@ -1,0 +1,20 @@
+{
+  "name": "渡山 Boot",
+  "description": "FastAPI 轻量单体应用框架 — 5 分钟启动的后端原型基座。DI 容器 + Bootstrap Pipeline + SQLite + WebSocket + AI 编码规范引擎",
+  "author": "渡山",
+  "version": "auto",
+  "repo_url": "https://github.com/ai-dushan/dushan-boot",
+  "tags": ["backend", "fastapi", "boot", "lightweight", "devops", "mvp"],
+  "features": [
+    "零登录 / 零租户 — Standalone-First 架构",
+    "SQLite 即用 — 无需外部数据库",
+    "Bootstrap Pipeline — 可插拔启动步骤",
+    "DI 容器 — 自动组件扫描与注入",
+    "WebSocket — 本地实时推送",
+    "AES/RSA 加密 — API Key 安全存储",
+    "Jinja2 SSR — 服务端渲染模板",
+    "AI Lint 引擎 — 25 条 AST 规则自动检查"
+  ],
+  "visible": true,
+  "icon": "python"
+}

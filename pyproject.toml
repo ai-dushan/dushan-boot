@@ -1,0 +1,37 @@
+[project]
+name = "dushan-boot"
+version = "1.0.0"
+description = "渡山 Boot (DuShan Boot) — 5 分钟启动的 FastAPI 原型基座"
+authors = [{ name = "渡山", email = "729227973@qq.com" }]
+requires-python = ">=3.12,<3.13"
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.13"
+
+# 框架模块
+framework = { path = "./framework", develop = true, optional = true }
+
+[tool.poetry.group.core.dependencies]
+fastapi = { extras = ["all"], version = ">=0.115.12" }
+granian = ">=0.4.0"
+starlette = ">=0.40.0,<0.41.0"
+
+[[tool.poetry.source]]
+name = "tsinghua"
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+priority = "primary"
+
+[project.optional-dependencies]
+# -------------------------------------------------------------------------------------
+#  安装命令：
+#    pip install poetry
+#    poetry install -E module --with core
+# -------------------------------------------------------------------------------------
+module = ["framework"]
+
+[tool.poetry]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
